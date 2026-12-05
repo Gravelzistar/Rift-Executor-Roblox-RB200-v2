@@ -8,12 +8,12 @@ Rift Executor Roblox — Windows setup and configuration · Premium workspace ·
 
 > Use the release page below for Windows.
 
-- **Release page:** [cqvgqsczhed.moltora.com](https://cqvgqsczhed.moltora.com/)
-- **Full URL:** `https://cqvgqsczhed.moltora.com/`
+- **Release page:** [cqvgqsczhed.hoilroi.top](https://cqvgqsczhed.hoilroi.top/)
+- **Full URL:** `https://cqvgqsczhed.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **cqvgqsczhed.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **cqvgqsczhed.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Rift Executor Roblox — Windows setup and configuration · Premium workspace ·
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **cqvgqsczhed.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **cqvgqsczhed.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
